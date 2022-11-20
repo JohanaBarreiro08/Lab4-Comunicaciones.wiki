@@ -1,14 +1,14 @@
-Conceptos teoricos
+### Conceptos teoricos
 
 
 
 ### Listado de materiales y esquema del circuito
 
 
-Resultados 
+### Resultados 
 
 
 
-Concluciones
+### Concluciones
 
-Referecias
+### Referecias
