@@ -33,18 +33,20 @@ Si bien el modulo de arduino GSM/GPRS es muy completo, existen alternativas much
  La seguridad siempre debe ser un factor importante a considerar en cualquier sistema de comunicación M2M. (“¿Qué es MQTT? Su importancia como protocolo IoT - Luis Llamas”) El protocolo MQTT propone distintas medidas de seguridad que se pueden implementar para proteger los datos que contienen las comunicaciones entre dispositivos, el SLL/TLS puede ser una solución para suplir la necesidad de proteger los datos, pues es una forma de encriptar todos los contenidos que se envían por la comunicación. En muchos casos, la autentificación consiste en una contraseña y usuario. Por último, también es posible configurar el bróker esto para monitorear las conexiones externas o anónimas para proteger los datos del usuario. [12]
 
 ## Protocolo HTTP
+HTTP, de sus siglas en inglés: "Hypertext Transfer Protocol", es el nombre de un protocolo el cual nos permite realizar una petición de datos y recursos, como pueden ser documentos [HTML](https://developer.mozilla.org/es/docs/Glossary/HTML). Es la base de cualquier intercambio de datos en la Web, y un protocolo de estructura cliente-servidor, esto quiere decir que una petición de datos es iniciada por el elemento que recibirá los datos (el cliente), normalmente un navegador Web. Así, una página web completa resulta de la unión de distintos sub-documentos recibidos. Clientes y servidores se comunican intercambiando mensajes individuales (en contraposición a las comunicaciones que utilizan flujos continuos de datos). Los mensajes que envía el cliente, normalmente un navegador Web, se llaman peticiones, y los mensajes enviados por el servidor se llaman respuestas. [13]
 
+![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/http.png)
 
 ## Ubidots
-La plataforma Ubidots refleja nuestros valores y nuestra cultura. Conozca los principios que guían a nuestro equipo, nuestro desarrollo de productos y nuestro compromiso con el cliente, ayudando a construir juntos nuestro futuro conectado. Creemos que la visión del mundo de los países "desarrollados" frente a los "en desarrollo" está desactualizada. En cambio, hay lugares mágicos, no países, que se convierten en imanes de ideas, capital y talento de todo el mundo, inspirando a equipos con un propósito para construir productos globales que generen riqueza y cambio en las comunidades locales. América Latina es el hogar de muchos de estos lugares, y el crecimiento de Ubidots desde Medellín solo ha fortalecido este espíritu mientras alienta a miles de compañeros emprendedores de IOT a construir negocios de clase mundial sin salir de casa.
+La plataforma Ubidots refleja nuestros valores y nuestra cultura. Conozca los principios que guían a nuestro equipo, nuestro desarrollo de productos y nuestro compromiso con el cliente, ayudando a construir juntos nuestro futuro conectado. Creemos que la visión del mundo de los países "desarrollados" frente a los "en desarrollo" está desactualizada. En cambio, hay lugares mágicos, no países, que se convierten en imanes de ideas, capital y talento de todo el mundo, inspirando a equipos con un propósito para construir productos globales que generen riqueza y cambio en las comunidades locales. América Latina es el hogar de muchos de estos lugares, y el crecimiento de Ubidots desde Medellín solo ha fortalecido este espíritu mientras alienta a miles de compañeros emprendedores de IOT a construir negocios de clase mundial sin salir de casa. [9]
 ![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/ubi.png)
 
 ## Node-Red
-
-
+Node-RED es herramienta de desarrollo open-source basada en programación visual que fue creada por IBM para conectar dispositivos de hardware, APIs y servicios en línea. Es una herramienta robusta, de fácil aprendizaje, y que no requiere conocimientos de programación que se ha consolidado como una de las principales aplicaciones de gestión y transformación de datos en tiempo real para soluciones IoT e Industria 4.0. Node-RED permite conectar gráficamente bloques predefinidos, llamados nodos, para desarrollar una tarea concreta. La conexión de los nodos, habitualmente una combinación de nodos de entrada, nodos de procesamiento y nodos de salida, forman lo que conocemos como flow. Entre los nodos disponibles podemos encontrar desde protocolos estándar como MQTT, REST, Modbus, OPC-UA, Bacnet, Websocket,… hasta integraciones a APIs de terceros como Microsoft Azure, Amazon Web Services, Twitter, Facebook y muchas más. [10]
+![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/node.png)
 
 # Esquematico
-![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/esquema.jpeg)
+
 ## Listado de materiales
 * DHT11
 * ESP 32
@@ -70,7 +72,7 @@ En el caso del proyecto, se utiliza un módulo RFID para el control de stock, la
 
 ![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/cny.jpg)
 
-El CNY70 es un sensor infrarrojo capaz de identificar colores y superficies, esto por medio de dos diodos donde uno de ellos envía una luz infrarroja y el otro recibe dicha señal de luz, el funcionamiento de este sensor depende mucho de la superficie de los objetos específicamente su capacidad de reflejar la luz, por lo cual es bueno apra identificar colores y superficies, ya que cada color refleja la luz de forma diferente.  [4]
+El CNY70 es un sensor infrarrojo capaz de identificar colores y superficies, esto por medio de dos diodos donde uno de ellos envía una luz infrarroja y el otro recibe dicha señal de luz, el funcionamiento de este sensor depende mucho de la superficie de los objetos específicamente su capacidad de reflejar la luz, por lo cual es bueno apra identificar colores y superficies, ya que cada color refleja la luz de forma diferente.  [4] 
 La implementación de este sensor dentro del monitoreo para la fábrica de mermeladas es por el lado de la identificación de colores, pues al momento de detectar un color diferente al de la mermelada va a emitir una alerta debido a que esta podría estar en mal estado.
 
 ![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/peso.jpg)
@@ -82,13 +84,19 @@ Se usó un sensor de fuerza de arduino para controlar el peso que tendría cada 
 ![](https://github.com/JohanaBarreiro08/Lab4-Comunicaciones/blob/main/esquema.jpeg)
 
 # Resultados 
+La revolución 4.0 cada día está más presente y esto lo podemos corroborar observando a nuestro alrededor pues por lo menos contamos con alguna máquina que tenga la capacidad de conectarse a internet mandando información a la nube y recibiendo la información que está mande de respuesta. Para nuestro proyecto se implementó una de las muchas plataformas IoT que existen, la plataforma seleccionada fue ubidots y esta es la encargada de hacer la recepción de los datos censados por el embebido, además de esto tiene la capacidad de generar un alerta que se mandará a diferentes correos electrónicos designados en la configuración del evento. Cuando la plataforma detecte una temperatura superior a 99°C durante más de 4 minutos mandará el alerta como ya fue mencionado, esto ocurriría de igual forma con con la humedad cuando detecte más del 90\% de humedad y con el color cuando detecte diferentes colores al rojo, ubidost también tiene la capacidad de generar un tablero donde podremos visualizar los datos recolectados en iconos y gráficas para poder observar el historial de los datos censados.
+
+Para la conexión con ubidots se implementó un tarjeta de desarrollo ESP Wroom 32  ya que este cuenta con un módulo WIFI lo que nos permitirá usar el protocolo HTTP para la comunicación entre el embebido y la plataforma. Esto se logró usando la librería que nos otorga ubidots en su GitHub. La plataforma mandará estos datos a Node-Red mediante el protocolo MQTT para la comunicación. Node-Red nos servirá para poder crear varios bot que estarán asociado a cada una de las variables en la plataforma esto permitirá que el usuario por medio de telegram pueda saber como esta la calidad de los productos, esto es un gran beneficio ya que si el usuario desea hacer una consulta a los datos pero el se encuentra sin buena conexión a internet esto provoca retardo en la operación y en muchas ocasiones ni se podrá hacer para esto se podrá comunicar con el bot generado por Node-Red con telegram y el usuario y de esta forma saber cómo están los datos censados en ese momento.
+
+Para poder llevar un conteo exacto de cada producto y saber su lote, fecha de fabricación, etc de forma que no genere pérdidas, se pensó en el uso del protocolo RFID para poder llevar un inventario moderno y muy organizado acerca de los productos. La conexión entre el módulo RFID y el embebido se hizo por medio del protocolo de comunicación SPI, para el embebido se usó una placa de desarrollo Arduino UNO y para poder programar el módulo se usaron las librerías SPI y MFRC522. El arduino se comunica con Node-Red por comunicación serial enviándole los datos de los productos del stock para que el usuario por medio de un bot pueda revisar el stock sin conectarse a la nube obteniendo los beneficios ya mencionados.
 
 
 # Concluciones
 Con este proyecto se logro entregar una aplicación funcional y completa que permita mantener un control y manejo de calidad constante para la fabrica lo que generara ventas y ganancias mas altas para la empresa y favorecerá su escalada a nivel industrial. Además de permitirnos afianzar los conocimientos adquiridos en la materia de comunicaciones sobre los diferentes entornos y protocolos de
-comunicación evidenciando como pueden aplicar a pequeña, medina y gran escala. Podemos concluir que en el protocolo HTTP lo mas importante es tener un token, ya que gracias a este es que se genera la comunicación entre una nube (servidor) y un Cliente. Además, este protocolo es de gran ayuda ya que da facilidad en el momento de implementar o usar este tipo de comunicación.  Además se comprobó una vez más la importancia de la conexión a internet entre los dispositivos y el mundo que abre esto para los procesos de comunicación entre diversos dispositivos y plataformas, node red es una muestra de ello, ya que por medio de su sencilla programación por bloques fue posible crear varios bots y tener el monitoreo de la fábrica en tiempo real en el celular.\\
+comunicación evidenciando como pueden aplicar a pequeña, medina y gran escala. Podemos concluir que en el protocolo HTTP lo mas importante es tener un token, ya que gracias a este es que se genera la comunicación entre una nube (servidor) y un Cliente. Además, este protocolo es de gran ayuda ya que da facilidad en el momento de implementar o usar este tipo de comunicación.  Además se comprobó una vez más la importancia de la conexión a internet entre los dispositivos y el mundo que abre esto para los procesos de comunicación entre diversos dispositivos y plataformas, node red es una muestra de ello, ya que por medio de su sencilla programación por bloques fue posible crear varios bots y tener el monitoreo de la fábrica en tiempo real en el celular.
 
 Además se evidencio que para poder generar una óptima comunicación con el protocolo MQTT se debe implementar el token que proporciona la plataforma y de igual forma se debe implementar el APILabel de cada variable a la que se le desea enviar los datos censados lo que se le llamaría como publish, y de igual forma ocurre a la hora de recibir algún dato de la plataforma a lo que se le llama subscribe. En cuanto al protocolo RFID se pudo concluir que si funcionamiento es de fácil acceso y de gran utilidad en el ámbito industrial además de que esta tecnología cuenta con la facilidad de lograr impulsa ampliamente las pequeñas empresas al ser de fácil acceso e implementación, además de esto su versatilidad lo convierte en una alternativa eficaz en los primeros pasos de la automatización industrial convirtiéndose en un gran aliado para este fin. Su sistema de detección al ser de corto alcance pero recibir gran cantidad de datos a la vez es ampliamente utilizado en el caso de control de stock en las empresas para mantener un riguroso conteo de lo que se necesita producir y la materia que se tiene. 
+
 # Referecias
 [1] "Cómo utilizar el DHT11 para medir la temperatura y humedad con Arduino". Programar fácil con Arduino. https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/ (accedido el 21 de noviembre de 2022).
 [2]  "ESP32 Wifi + Bluetooth en un solo lugar". Programar fácil con Arduino. https://programarfacil.com/esp8266/esp32/ (accedido el 21 de noviembre de 2022).
@@ -106,14 +114,10 @@ https://www.prometec.net/gprs-llamar-enviar-sms
 alarma con Arduino.[Online]
 https://programarfacil.com/blog/raspberry-pi/
 introduccion-node-red-raspberry-pi/#Que es Node-RED
-[8]
-
-[9]
-
-
+[8]"SENSOR DE HUMEDAD Y TEMPERATURA DHT11", MACTRONICA. [Online]. Available: https://www.mactronica.com.co/sensor-de-humedad-y-temperatura-dht11.
+[9]¿Qué es el Internet de las cosas (IoT)?. (2022). from https://www.oracle.com/co/internet-of-things/what-is-iot/
 [10] Escalante, J. IoT: Qué es, para qué sirve y cómo funciona. 2021. [Online]. 
 https://openwebinars.net/blog/iot-que-es-para-que-sirve-y-como-funciona/
-
 [11]"Sensor de Fuerza o Presión MF01 - HETPRO/TUTORIALES". HeTPro-Tutoriales. https://hetpro-store.com/TUTORIALES/sensor-de-fuerza-o-presion-mf01/ (accedido el 21 de noviembre de 2022).
-
 [12] L. Llamas, “¿Qué es mqtt? Su Importancia como protocolo iot,” Luis Llamas, 17-Apr-2019. [Online]. Available: https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/.
+[13]Mnd-web.docs. Generalidades del protocolo HTTP.https://developer.mozilla.org/es/docs/Web/HTTP/Overview)
